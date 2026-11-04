@@ -1,9 +1,5 @@
 # Week 6: Poisson regression
-# Question: Do home advantage and opponent rank explain
-# the number of goals scored by Ashford United?
-
 matches <- read.csv("data/ashford_matches.csv")
-
 head(matches)
 dim(matches)  # Should show 46 rows and 4 columns
 summary(matches)
@@ -247,11 +243,3 @@ plot(
 )
 
 dev.off()
-
-# Discussion notes:
-# - Interpret home advantage while holding rank constant.
-# - Interpret rank while holding home/away constant.
-# - Discuss dispersion and influential observations.
-# - Each opponent appears twice, so independence is an assumption
-#   to revisit when studying grouped data.
-# - Results describe associations, not causal effects.

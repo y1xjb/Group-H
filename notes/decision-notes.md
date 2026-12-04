@@ -33,7 +33,7 @@ Examples of things to log: which model we chose and what else we tried, how we h
 ## 3 Dec 2026 – Choosing the three questions
 
 - **Proposed by:** Shadman
-- **Agreed by group on:** [date / where]
+- **Agreed by group on:** 04/12/26 12:00pm 
 
 **Questions chosen:**
 

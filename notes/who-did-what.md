@@ -46,9 +46,9 @@ Add a row whenever someone does a meaningful piece of work. Be specific and hone
 - Wrote the proposal document setting out the three questions, the justification for each, the rejected alternatives and a checklist against the brief's requirements.
 - Proposed the task split for the five members and shared it with the group for agreement. [where and when]
 
-  ## 17 Dec 2026
+## 17 Dec 2026
 
-  **Aaron**
+**Aaron**
 
   Question 3:
 - Carried out model selection using AIC and adjusted R-squared.

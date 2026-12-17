@@ -51,5 +51,5 @@ Add a row whenever someone does a meaningful piece of work. Be specific and hone
   **Aaron**
 
   Question 3:
-  -Carried out model selection using AIC and adjusted R-squared.
-  -Assessed final model using diagnostic checks(fittedvresiduals,Q-Q plot,Shapiro-Wilk,Breusch-Pagan and leverage).
+- Carried out model selection using AIC and adjusted R-squared.
+- Assessed final model using diagnostic checks(fittedvresiduals,Q-Q plot,Shapiro-Wilk,Breusch-Pagan and leverage).
